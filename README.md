@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./banner.svg" alt="Zane Richardson — AI Governance, Compliance & Risk Engineering" width="100%" />
+  <img src="./banner.png" alt="Zane Richardson — AI Governance, Compliance &amp; Risk Engineering" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./metrics.svg" alt="Portfolio Assurance & Engineering Metrics" width="100%" />
+  <img src="./metrics.png" alt="Portfolio Assurance &amp; Engineering Metrics" width="100%" />
 </p>
 
 > **Engineering-Backed Governance Philosophy:** Don't just write policy memos — engineer verifiable technical controls, audit your own software against statutory frameworks, document real findings and remediations, and ship zero-telemetry tools anyone can verify offline.
