@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Zane Richardson — AI Governance, Compliance & Risk Engineering">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070d19"/>
+      <stop offset="52%" stop-color="#0f1b30"/>
+      <stop offset="100%" stop-color="#0a1628"/>
+    </linearGradient>
+    <radialGradient id="glowL" cx="16%" cy="28%" r="52%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="88%" cy="74%" r="48%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Outer rounded dark slate frame -->
+  <rect x="2" y="2" width="1196" height="296" rx="22" fill="url(#bg)" stroke="#1e293b" stroke-width="2"/>
+  <rect x="2" y="2" width="1196" height="296" rx="22" fill="url(#grid)"/>
+  <rect x="2" y="2" width="1196" height="296" rx="22" fill="url(#glowL)"/>
+  <rect x="2" y="2" width="1196" height="296" rx="22" fill="url(#glowR)"/>
+
+  <!-- Subtle architectural top accent bar -->
+  <rect x="44" y="26" width="1112" height="3" rx="1.5" fill="url(#accentLine)" opacity="0.85"/>
+
+  <!-- Left InfoSec Studio Shield Emblem -->
+  <g transform="translate(56, 68)">
+    <rect x="0" y="0" width="68" height="68" rx="16" fill="#f8fafc" opacity="0.96"/>
+    <path d="M34 14.5 C27.8 20.3 20.6 23.6 15.2 24.4 C15.2 40.2 22.1 51.3 34 55.6 C45.9 51.3 52.8 40.2 52.8 24.4 C47.4 23.6 40.2 20.3 34 14.5 Z" fill="none" stroke="#0f172a" stroke-width="3.6" stroke-linejoin="round"/>
+    <path d="M25.5 34.5 L31.2 40.2 L43 27.8" fill="none" stroke="#0f172a" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Name & Executive Positioning -->
+  <text x="148" y="96" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Inter, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.6" fill="#38bdf8">INFOSEC STUDIO · AI GOVERNANCE &amp; ASSURANCE PORTFOLIO</text>
+  <text x="148" y="138" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Inter, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.8" fill="#ffffff">Zane Richardson</text>
+  <text x="148" y="168" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Inter, Arial, sans-serif" font-size="17" font-weight="500" fill="#cbd5e1">AI Governance · Regulatory Compliance · Privacy-by-Design · Security &amp; Risk Engineering</text>
+
+  <!-- Right-side Assurance Seal Card -->
+  <g transform="translate(918, 66)">
+    <rect x="0" y="0" width="234" height="108" rx="14" fill="#0b1526" fill-opacity="0.82" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.4"/>
+    <circle cx="24" cy="28" r="5" fill="#10b981"/>
+    <text x="38" y="32" font-family="Consolas, Menlo, monospace" font-size="11.5" font-weight="700" fill="#6ee7b7" letter-spacing="0.8">VERIFIED SELF-AUDITED</text>
+    <text x="20" y="61" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff">15 / 15 PASS</text>
+    <text x="20" y="81" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#94a3b8">AIGP BoK v2.1 · Zero-CDN</text>
+    <text x="20" y="96" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#7dd3fc">0 trackers · 0 cookies · CSP</text>
+  </g>
+
+  <!-- Framework & Domain Pill Strip -->
+  <g transform="translate(56, 206)" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="700">
+    <rect x="0" y="0" width="124" height="32" rx="16" fill="#0ea5e9" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <text x="62" y="20" text-anchor="middle" fill="#bae6fd">EU AI Act</text>
+
+    <rect x="136" y="0" width="146" height="32" rx="16" fill="#6366f1" fill-opacity="0.15" stroke="#818cf8" stroke-opacity="0.45"/>
+    <text x="209" y="20" text-anchor="middle" fill="#c7d2fe">NIST AI RMF</text>
+
+    <rect x="294" y="0" width="154" height="32" rx="16" fill="#10b981" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.45"/>
+    <text x="371" y="20" text-anchor="middle" fill="#a7f3d0">ISO/IEC 42001</text>
+
+    <rect x="460" y="0" width="146" height="32" rx="16" fill="#0ea5e9" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <text x="533" y="20" text-anchor="middle" fill="#bae6fd">GDPR &amp; CCPA</text>
+
+    <rect x="618" y="0" width="174" height="32" rx="16" fill="#f59e0b" fill-opacity="0.14" stroke="#fbbf24" stroke-opacity="0.45"/>
+    <text x="705" y="20" text-anchor="middle" fill="#fde68a">IAPP AIGP v2.1</text>
+
+    <rect x="804" y="0" width="146" height="32" rx="16" fill="#6366f1" fill-opacity="0.15" stroke="#818cf8" stroke-opacity="0.45"/>
+    <text x="877" y="20" text-anchor="middle" fill="#c7d2fe">CISSP / GRC</text>
+
+    <rect x="962" y="0" width="134" height="32" rx="16" fill="#10b981" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.45"/>
+    <text x="1029" y="20" text-anchor="middle" fill="#a7f3d0">Air-Gapped</text>
+  </g>
+
+  <!-- Subtle bottom caption -->
+  <text x="56" y="272" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b">Translating complex AI regulations, privacy law, and security risk into verifiable, auditable software.</text>
+  <text x="1152" y="272" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="11.5" fill="#64748b">github.com/Zane3394</text>
+</svg>
